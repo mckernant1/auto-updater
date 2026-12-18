@@ -1,8 +1,11 @@
 [package]
 name = "auto-updater"
-version = "0.2.7"
+version = "0.2.8"
 authors = ["Tom McKernan <tmeaglei@gmail.com>"]
 edition = "2024"
+license = "MIT"
+description = "Automatically run maintinence scripts on startup"
+repository = "https://github.com/mckernant1/auto-updater"
 
 build = "build.rs"
 
